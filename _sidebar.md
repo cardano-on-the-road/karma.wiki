@@ -1,9 +1,9 @@
 ## Summary
 
-* [Home](Home.md)
-* [The tokenomics](Tokenomics.md)
-* [Smart-contracts](Smart_contracts.md)
-* [Project sustainabity](Sustainability.md)
-* [KPI](kpi.md)
-* [The team](Team.md)
-* [The Roadmap](Roadmap.md)
+* [Home](Home)
+* [The tokenomics](Tokenomics)
+* [Smart-contracts](Smart_contracts)
+* [Project sustainabity](Sustainability)
+* [KPI](kpi)
+* [The team](Team)
+* [The Roadmap](Roadmap)
