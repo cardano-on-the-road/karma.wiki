@@ -1,7 +1,7 @@
 # Project Karma
 
 ## The purpose
-![](IMG/slide/karma.001.jpeg)
+![](IMG/karma/karma.001.jpeg)
 
 **Everyone should have the chance to handle their tokens and their tokenomics, as now users can manage a blog.**
 
@@ -29,4 +29,4 @@ The DApp will provide the following functionalities:
 ## The market
 The following report released by [Grandview Research](https://www.grandviewresearch.com/industry-analysis/influencer-marketing-platform-market) shows the exponential growth of the influencer marketing market, and how crucial the impact of this market will be for the future.
 
-![](IMG/us-influencer-marketing-platform-market.png)
+![](IMG/us-influencer-marketing-platform-market.jpg)
