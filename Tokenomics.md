@@ -15,7 +15,7 @@ The DApp will provide the following functionalities:
 
 The user interface will be highly user-friendly to be easily used by an outsider of the blockchain field.
 
-## Use cases and customers
+# Actors
 ![](IMG/karma/karma.004.jpeg)
 
 **A Creator can:**
@@ -34,3 +34,11 @@ The user interface will be highly user-friendly to be easily used by an outsider
 * **Retailers** can use the same approach for their loyalty campaigns.
 * An **Investor** can pay a different amount based on the performance achieved by the Creator  
 * In the advanced stages of the project, there will be **DAO tools** to build a better connection between Creators and Supporters. 
+
+# Use case
+
+## Use case 1
+![](IMG/karma/karma.005.jpeg)
+
+## Use case 2 
+![](IMG/karma/karma.006.jpeg)

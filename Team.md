@@ -1,6 +1,6 @@
 # The team
 
-![](IMG/karma/karma.007.jpeg)
+![](IMG/karma/karma.009.jpeg)
 
 ### Valerio Mellini contacts
 * [LinkedIn](https://www.linkedin.com/in/valerio-mellini-001/)

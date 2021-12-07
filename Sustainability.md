@@ -1,3 +1,3 @@
 # The project sustainability
 
-![](IMG/karma/karma.008.jpeg)
+![](IMG/karma/karma.010.jpeg)
