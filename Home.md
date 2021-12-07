@@ -3,11 +3,11 @@
 ## The purpose
 ![](IMG/karma/karma.001.jpeg)
 
-**Everyone should have the chance to handle their tokens and their tokenomics, as now users can manage a blog.**
+**Everyone should have the chance to handle their tokens and their tokenomics, as now they can manage a blog.**
 
-We want to create a better connection between **Subscribers** and **Content Creators**. 
+We want to create a valuable connection between **Subscribers** and **Content Creators**. 
 
-The mission consists of helping the Creators get funds and enforce their brands by intuitively distributing personal tokens. Besides, Subscribers participate in the creation process, investing in the creators, which they believe.   
+The mission consists of helping the Creators get funds efficiently, distributing personal tokens/NFTs, and correlating the value of their brand to the value of the tokens. Besides, Subscribers participate in the creation process, investing in the creators, which they believe. 
 
 As a side effect, We think that Content Creators could rapidly drive the mass adoption of Tokens and NFTs through their activities.
 
